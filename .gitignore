@@ -1,0 +1,11 @@
+# Scripts contain API keys — keep local only
+generate_assets.py
+scripts/
+__pycache__/
+*.py
+*.pyc
+
+# Secrets
+.env
+*.key
+credentials*
